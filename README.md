@@ -113,24 +113,6 @@ free to run.
 
 ---
 
-## 5. How to talk about this in an interview
-
-- **Why "agentic" and not just "a prompt"**: each agent has a narrow role and
-  its own system prompt; the Researcher agent's output is grounded by an
-  actual tool call (`web_search`), not the model's memory; the Critic agent
-  creates a real feedback loop (self-correction) instead of one-shot output.
-- **Design decisions worth defending**: SSE streaming so the user sees
-  reasoning progress instead of staring at a spinner; JSON-mode calls for the
-  Planner/Critic so their output is machine-parseable; fail-soft search
-  (`tools.py`) so one flaky search doesn't crash the whole pipeline.
-- **Natural extensions to mention if asked "what would you add"**: persistent
-  memory/history per user, parallel research (subtasks run concurrently),
-  swapping the search tool for a paid API (Tavily/SerpAPI) for higher-quality
-  results, adding a second Critic pass or a human-in-the-loop approval step,
-  or rewriting the orchestrator with LangGraph/CrewAI to show framework
-  familiarity on top of understanding the fundamentals.
-
----
 
 ## Project structure
 
